@@ -7,3 +7,5 @@ See http://astrolog-online.net/vulkan/help/ for help.
 Installation notes: http://astrolog-online.net/vulkan/help/?p=getting-started\installation
 
 Vulkan AstroSystem Overview: http://astrolog-online.net/vulkan/help/?p=getting-started\intro
+
+![](http://astrolog-online.net/web/vulkan/img/visual-chart-view.png)
